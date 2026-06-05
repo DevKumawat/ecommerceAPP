@@ -1,0 +1,83 @@
+.page {
+  padding: 28px 32px 80px;
+  max-width: 1320px;
+  margin: 0 auto;
+  animation: fadeIn 0.3s ease;
+}
+
+.pageTitle {
+  font-size: 26px;
+  font-weight: 800;
+  color: #111827;
+  margin: 0 0 8px;
+  letter-spacing: -0.5px;
+}
+
+.pageSubtitle {
+  font-size: 14px;
+  color: #94a3b8;
+  margin: 0 0 28px;
+  font-weight: 400;
+}
+
+.layout {
+  display: flex;
+  gap: 28px;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.error {
+  color: #ef4444;
+  text-align: center;
+  padding: 60px 20px;
+  font-size: 15px;
+  background: #fef2f2;
+  border-radius: 12px;
+}
+
+.empty {
+  color: #94a3b8;
+  text-align: center;
+  padding: 80px 20px;
+  font-size: 15px;
+}
+
+.resultsCount {
+  font-size: 13px;
+  color: #94a3b8;
+  margin: 0 0 16px;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 20px 16px 80px;
+  }
+  .layout {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .pageTitle {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 400px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
